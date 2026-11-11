@@ -18,6 +18,46 @@ a:focus-visible,summary:focus-visible{outline:3px solid #117a71;outline-offset:3
 @media print{body,header,section{background:white;color:black}header{padding:0}header p{color:black}nav{display:none}section{border:0;padding:0}details{break-inside:avoid}details:not([open])>.answer{display:block}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .transcript{overflow-wrap:anywhere}.transcript p{max-width:78ch}
+
+/* Keep long lesson text readable at every screen size. */
+body{overflow-wrap:break-word}
+nav a{display:flex;align-items:center;min-height:44px}
+summary{min-height:44px;padding-block:.5rem;line-height:1.5}
+details{padding-block:.25rem}
+.answer{padding-bottom:.4rem}
+h1,h2,h3{overflow-wrap:anywhere}
+@media screen and (max-width:40rem){
+  header{padding:2rem 1rem 1.75rem}
+  h1{font-size:clamp(1.8rem,7.5vw,2.6rem);line-height:1.15}
+  header p{font-size:.95rem;max-width:34ch}
+  main{padding:1rem .75rem 2rem}
+  nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem}
+  nav a{padding:.6rem .7rem;font-size:.9rem;line-height:1.35}
+  section{padding:1.1rem .9rem;border-radius:.65rem}
+  h2{font-size:1.4rem;line-height:1.3}
+  h3{font-size:1.1rem;line-height:1.4}
+  p,li{line-height:1.75}
+  .note{padding:.75rem;margin-block:1rem}
+  details{padding-inline:.7rem}
+  summary{font-size:1rem}
+  ul,ol{padding-inline-start:1.25rem}
+  table,tbody,tr,td{display:block;width:100%}
+  /* Retain column headings for assistive technology. */
+  thead{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+  caption{display:block;margin-bottom:.6rem;line-height:1.5}
+  tbody{border:1px solid var(--line);border-radius:.5rem;overflow:hidden}
+  tr+tr{border-top:1px solid var(--line)}
+  td{border:0;padding:.65rem .75rem;overflow-wrap:break-word}
+  td:first-child{background:#eef6f4;color:var(--accent);font-weight:700;padding-bottom:.5rem}
+  td+td{padding-top:.5rem}
+  .transcript p{line-height:1.8}
+  footer{padding-inline:.25rem;overflow-wrap:anywhere}
+}
+@media screen and (max-width:22rem){
+  main{padding-inline:.5rem}
+  section{padding-inline:.75rem}
+  nav a{font-size:.85rem;padding-inline:.55rem}
+}
 </style>
 </head>
 <body>
@@ -29,14 +69,14 @@ a:focus-visible,summary:focus-visible{outline:3px solid #117a71;outline-offset:3
 <section id="temel">
 <h2>1. İBE’nin kapsamı</h2>
 <p><strong>İnsan bilgisayar etkileşimi (İBE)</strong>, etkileşimli teknolojilerin tasarlanması, geliştirilmesi, değerlendirilmesi ve uygulanmasıyla ilgilenen disiplinlerarası çalışma alanıdır. Örneğin bir ATM, teknik olarak çalışsa bile hedef kullanıcı para çekme işlemini yardımsız tamamlayamıyorsa kullanılabilirlik sorunu vardır.</p>
-<table><caption>İBE’nin dört boyutu</caption><thead><tr><th scope="col">Boyut</th><th scope="col">Ne inceler?</th></tr></thead><tbody>
-<tr><td>Disiplinlerarası çalışma</td><td>Bilgisayar bilimleri, bilişsel psikoloji, ergonomi, tasarım ve sosyal bilimlerin birlikte katkısını.</td></tr>
-<tr><td>Kullanılabilirlik</td><td>Teknolojinin hedef kullanıcılar için nasıl daha kolay kullanılabileceğini.</td></tr>
-<tr><td>Tasarım</td><td>Kullanım ve işlev açısından daha iyi etkileşimli ürünlerin nasıl geliştirileceğini.</td></tr>
-<tr><td>Etki</td><td>Teknolojinin insanların yaşamını ve davranışlarını nasıl değiştirdiğini.</td></tr>
+<table role="table"><caption>İBE’nin dört boyutu</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Boyut</th><th scope="col" role="columnheader">Ne inceler?</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell">Disiplinlerarası çalışma</td><td role="cell">Bilgisayar bilimleri, bilişsel psikoloji, ergonomi, tasarım ve sosyal bilimlerin birlikte katkısını.</td></tr>
+<tr role="row"><td role="cell">Kullanılabilirlik</td><td role="cell">Teknolojinin hedef kullanıcılar için nasıl daha kolay kullanılabileceğini.</td></tr>
+<tr role="row"><td role="cell">Tasarım</td><td role="cell">Kullanım ve işlev açısından daha iyi etkileşimli ürünlerin nasıl geliştirileceğini.</td></tr>
+<tr role="row"><td role="cell">Etki</td><td role="cell">Teknolojinin insanların yaşamını ve davranışlarını nasıl değiştirdiğini.</td></tr>
 </tbody></table>
-<table><caption>İBE’nin dört bileşeni</caption><thead><tr><th scope="col">Bileşen</th><th scope="col">Ders kayıt örneği</th></tr></thead><tbody>
-<tr><td>Kullanıcı</td><td>Öğrenci.</td></tr><tr><td>Araç / arayüz</td><td>Telefon ve ders kayıt sistemi.</td></tr><tr><td>Görev</td><td>Ders kaydını tamamlamak.</td></tr><tr><td>Bağlam</td><td>Örneğin kalabalık ve sarsılan bir otobüs.</td></tr></tbody></table>
+<table role="table"><caption>İBE’nin dört bileşeni</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Bileşen</th><th scope="col" role="columnheader">Ders kayıt örneği</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell">Kullanıcı</td><td role="cell">Öğrenci.</td></tr><tr role="row"><td role="cell">Araç / arayüz</td><td role="cell">Telefon ve ders kayıt sistemi.</td></tr><tr role="row"><td role="cell">Görev</td><td role="cell">Ders kaydını tamamlamak.</td></tr><tr role="row"><td role="cell">Bağlam</td><td role="cell">Örneğin kalabalık ve sarsılan bir otobüs.</td></tr></tbody></table>
 <p class="note">Boyutlar alanın ele aldığı yönleri, bileşenler ise belirli bir etkileşimi oluşturan unsurları anlatır. “Kullanımı kolay” derken <strong>kimler için, hangi görevde ve hangi koşullarda</strong> sorularını düşün.</p>
 
 <h3>İlk dersteki örnekler</h3>
@@ -46,13 +86,13 @@ a:focus-visible,summary:focus-visible{outline:3px solid #117a71;outline-offset:3
 </section>
 <section id="tarih">
 <h2>2. Tarihçe ve İBE’nin önem kazanması</h2>
-<table><thead><tr><th scope="col">İsim</th><th scope="col">Katkı</th></tr></thead><tbody>
-<tr><td>Vannevar Bush</td><td>Memex fikri. Belgeleri çağrışımsal bağlantılarla ilişkilendirme.</td></tr>
-<tr><td>Brian Shackel</td><td>Bilgisayar ergonomisi üzerine öncü çalışma.</td></tr>
-<tr><td>J. C. R. Licklider</td><td>İnsan–bilgisayar bütünleşmesi. İnsan ve bilgisayarın birlikte çalışması.</td></tr>
-<tr><td>Douglas Engelbart</td><td>İnsan yeteneklerini bilgisayarla destekleme, fare ve hipermetin gösterimi.</td></tr>
-<tr><td>Ted Nelson</td><td>Hipermetin (hypertext) terimi. Bağlantılarla doğrusal olmayan gezinme.</td></tr>
-<tr><td>Lucy Suchman</td><td>Etkileşimin anlaşılmasında bağlamın rolü.</td></tr>
+<table role="table"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">İsim</th><th scope="col" role="columnheader">Katkı</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell">Vannevar Bush</td><td role="cell">Memex fikri. Belgeleri çağrışımsal bağlantılarla ilişkilendirme.</td></tr>
+<tr role="row"><td role="cell">Brian Shackel</td><td role="cell">Bilgisayar ergonomisi üzerine öncü çalışma.</td></tr>
+<tr role="row"><td role="cell">J. C. R. Licklider</td><td role="cell">İnsan–bilgisayar bütünleşmesi. İnsan ve bilgisayarın birlikte çalışması.</td></tr>
+<tr role="row"><td role="cell">Douglas Engelbart</td><td role="cell">İnsan yeteneklerini bilgisayarla destekleme, fare ve hipermetin gösterimi.</td></tr>
+<tr role="row"><td role="cell">Ted Nelson</td><td role="cell">Hipermetin (hypertext) terimi. Bağlantılarla doğrusal olmayan gezinme.</td></tr>
+<tr role="row"><td role="cell">Lucy Suchman</td><td role="cell">Etkileşimin anlaşılmasında bağlamın rolü.</td></tr>
 </tbody></table>
 <p>Türkiye’de dersin öne çıkardığı örnekler, Kürşat Çağıltay’ın ODTÜ’deki öncü çalışmaları, TÜBİTAK Vizyon 2023 ve kamu hizmetlerinde e-Devlet kullanılabilirliğidir.</p>
 <ul>
@@ -82,13 +122,13 @@ a:focus-visible,summary:focus-visible{outline:3px solid #117a71;outline-offset:3
 </section>
 <section id="test">
 <h2>3. Kullanılabilirlik ve test</h2>
-<table><thead><tr><th scope="col">Ölçüt</th><th scope="col">Nasıl anlaşılır?</th></tr></thead><tbody>
-<tr><td>Etkililik</td><td>Kullanıcı hedefe doğru ve eksiksiz ulaştı mı?</td></tr>
-<tr><td>Verimlilik</td><td>Sonuca ulaşmak ne kadar zaman ve çaba gerektirdi?</td></tr>
-<tr><td>Memnuniyet</td><td>Kullanıcı deneyimi nasıl değerlendirdi?</td></tr>
-<tr><td>Öğrenilebilirlik</td><td>Kullanıcı sistemi ilk karşılaşmada ne kadar kolay öğreniyor?</td></tr>
-<tr><td>Hatırlanabilirlik</td><td>Bir aradan sonra sistemi yeniden öğrenmeden kullanabiliyor mu?</td></tr>
-<tr><td>Hatalar</td><td>Sistem hatayı önlüyor mu? Hata olursa kullanıcı kolayca geri dönebiliyor mu?</td></tr>
+<table role="table"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Ölçüt</th><th scope="col" role="columnheader">Nasıl anlaşılır?</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell">Etkililik</td><td role="cell">Kullanıcı hedefe doğru ve eksiksiz ulaştı mı?</td></tr>
+<tr role="row"><td role="cell">Verimlilik</td><td role="cell">Sonuca ulaşmak ne kadar zaman ve çaba gerektirdi?</td></tr>
+<tr role="row"><td role="cell">Memnuniyet</td><td role="cell">Kullanıcı deneyimi nasıl değerlendirdi?</td></tr>
+<tr role="row"><td role="cell">Öğrenilebilirlik</td><td role="cell">Kullanıcı sistemi ilk karşılaşmada ne kadar kolay öğreniyor?</td></tr>
+<tr role="row"><td role="cell">Hatırlanabilirlik</td><td role="cell">Bir aradan sonra sistemi yeniden öğrenmeden kullanabiliyor mu?</td></tr>
+<tr role="row"><td role="cell">Hatalar</td><td role="cell">Sistem hatayı önlüyor mu? Hata olursa kullanıcı kolayca geri dönebiliyor mu?</td></tr>
 </tbody></table>
 <p>Doğru hesaba yapılan bir transfer on dakika sürüyorsa etkililik sağlanmış, verimlilik düşük olabilir. Memnuniyet ayrıca ölçülür. Örneğin güven duygusu da deneyimi etkiler.</p>
 <p><strong>Kullanılabilirlik mühendisliği</strong> analiz, tasarım, geliştirme ve değerlendirme boyunca yürütülen sistemli çalışmadır. Gerçek hedef kullanıcılarla, gerçekçi görev ve koşullarda test yapılır. Görevin başarısı, süresi, hata ve zorlanma noktaları kaydedilir, ardından kullanıcının görüşü alınır. Testte ipucu verilirse bu yardım kaydedilir. Kullanıcı alışkanlıkları da yorumlamada dikkate alınır.</p>
@@ -107,12 +147,12 @@ a:focus-visible,summary:focus-visible{outline:3px solid #117a71;outline-offset:3
 <p><strong>Metaforik arayüzler</strong>, günlük hayattan bilinen kavramları bilgisayara taşıyarak kullanıcının işlemi tahmin etmesini sağlar. Masaüstü çalışma alanını, klasör belge düzenini, çöp kutusu ise istenmeyen öğelerin kaldırılmasını temsil eder. Sınavda metaforu açıklarken <strong>gündelik kavramı, bilgisayardaki karşılığını ve işlemi nasıl anlaşılır kıldığını</strong> yaz.</p>
 
 <h3>Klavye, fare ve diğer etkileşim araçları</h3>
-<table><thead><tr><th scope="col">Araç</th><th scope="col">Dersin vurgusu</th></tr></thead><tbody>
-<tr><td>Q (QWERTY)</td><td>Daktilo geçmişinden gelen ve yaygınlaşan düzen. Yaygın alışkanlıklar başka düzene geçişi etkiler.</td></tr>
-<tr><td>Dvorak</td><td>İngilizcede kullanılan harflere ve parmak hareketlerine göre tasarlanan alternatif düzen. Verim hedefiyle benimsenme farklı konulardır.</td></tr>
-<tr><td>F klavye</td><td>İhsan Yener’in 1955’te, Türkçedeki harf kullanımının istatistiklerinden yararlanarak geliştirdiği düzen.</td></tr>
-<tr><td>Fare ve grafik arayüz</td><td>Engelbart’ın fare çalışması, Xerox PARC ve 1981’deki Xerox Star örneği. Pencereler, menüler ve simgeler fareyle etkileşimi destekler. Derste Macintosh da bu gelişim çizgisinde anılır.</td></tr>
-<tr><td>Görsel, işitsel ve dokunsal arayüz</td><td>Ekran ve hologram görsel, hoparlör işitsel, titreşim dokunsal çıktı örneğidir. Çoklu dokunma, gözle denetim ve beyin sinyalleriyle etkileşim de derste anılan örneklerdir.</td></tr>
+<table role="table"><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Araç</th><th scope="col" role="columnheader">Dersin vurgusu</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell">Q (QWERTY)</td><td role="cell">Daktilo geçmişinden gelen ve yaygınlaşan düzen. Yaygın alışkanlıklar başka düzene geçişi etkiler.</td></tr>
+<tr role="row"><td role="cell">Dvorak</td><td role="cell">İngilizcede kullanılan harflere ve parmak hareketlerine göre tasarlanan alternatif düzen. Verim hedefiyle benimsenme farklı konulardır.</td></tr>
+<tr role="row"><td role="cell">F klavye</td><td role="cell">İhsan Yener’in 1955’te, Türkçedeki harf kullanımının istatistiklerinden yararlanarak geliştirdiği düzen.</td></tr>
+<tr role="row"><td role="cell">Fare ve grafik arayüz</td><td role="cell">Engelbart’ın fare çalışması, Xerox PARC ve 1981’deki Xerox Star örneği. Pencereler, menüler ve simgeler fareyle etkileşimi destekler. Derste Macintosh da bu gelişim çizgisinde anılır.</td></tr>
+<tr role="row"><td role="cell">Görsel, işitsel ve dokunsal arayüz</td><td role="cell">Ekran ve hologram görsel, hoparlör işitsel, titreşim dokunsal çıktı örneğidir. Çoklu dokunma, gözle denetim ve beyin sinyalleriyle etkileşim de derste anılan örneklerdir.</td></tr>
 </tbody></table>
 <p>Fiziksel ergonomi çalışma ortamını da kapsar. Ekran konumu, sandalye yüksekliği, aydınlatma, fare ve klavyeye erişim birlikte düşünülür. Arayüzde ekran alanı kısıtlıysa bilgilerin yerleşimi ve önceliği kullanım kolaylığını etkiler.</p>
 
@@ -120,24 +160,24 @@ a:focus-visible,summary:focus-visible{outline:3px solid #117a71;outline-offset:3
 <section id="norman">
 <h2>5. Norman’ın 7 aşaması ve iki körfez</h2>
 <p>Norman, etkileşimdeki zihinsel kararları ve fiziksel eylemleri bir süreç olarak ele alır. Shneiderman, deneysel bulgulardan arayüz tasarım önerileri çıkarır. Suchman ise eylemi anlamada kullanıcının içinde bulunduğu bağlamı vurgular.</p>
-<table><caption>Örnek görev · Yazılan metni kaydetmek</caption><thead><tr><th scope="col">Aşama</th><th scope="col">Örnek</th></tr></thead><tbody>
-<tr><td>1. Hedef ve beklentiler</td><td>Metnim kaybolmasın.</td></tr>
-<tr><td>2. Niyet</td><td>Dosyayı kaydetmeye karar veririm.</td></tr>
-<tr><td>3. Eylem dizisini belirleme</td><td>Dosya menüsünü açıp Kaydet’i seçeceğim.</td></tr>
-<tr><td>4. Gerçekleştirme</td><td>Menüyü açar ve Kaydet’e tıklarım.</td></tr>
-<tr><td>5. Algılama</td><td>Ekranda “Kaydedildi” yazısını görürüm.</td></tr>
-<tr><td>6. Yorumlama</td><td>Mesajın dosyanın kaydedildiği anlamına geldiğini anlarım.</td></tr>
-<tr><td>7. Değerlendirme</td><td>Sonucun metni koruma hedefimi karşılayıp karşılamadığını kontrol ederim.</td></tr>
+<table role="table"><caption>Örnek görev · Yazılan metni kaydetmek</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Aşama</th><th scope="col" role="columnheader">Örnek</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell">1. Hedef ve beklentiler</td><td role="cell">Metnim kaybolmasın.</td></tr>
+<tr role="row"><td role="cell">2. Niyet</td><td role="cell">Dosyayı kaydetmeye karar veririm.</td></tr>
+<tr role="row"><td role="cell">3. Eylem dizisini belirleme</td><td role="cell">Dosya menüsünü açıp Kaydet’i seçeceğim.</td></tr>
+<tr role="row"><td role="cell">4. Gerçekleştirme</td><td role="cell">Menüyü açar ve Kaydet’e tıklarım.</td></tr>
+<tr role="row"><td role="cell">5. Algılama</td><td role="cell">Ekranda “Kaydedildi” yazısını görürüm.</td></tr>
+<tr role="row"><td role="cell">6. Yorumlama</td><td role="cell">Mesajın dosyanın kaydedildiği anlamına geldiğini anlarım.</td></tr>
+<tr role="row"><td role="cell">7. Değerlendirme</td><td role="cell">Sonucun metni koruma hedefimi karşılayıp karşılamadığını kontrol ederim.</td></tr>
 </tbody></table>
 <ul>
 <li><strong>Gerçekleştirme körfezi:</strong> Kullanıcı ne yapmak istediğini bilir, ancak bunu sistemde nasıl yapacağını bulamaz. Örnek olarak Kaydet düğmesi belirsiz bir menüde saklıdır.</li>
 <li><strong>Değerlendirme körfezi:</strong> Kullanıcı sistemin durumunu algılamakta, yorumlamakta veya hedefle karşılaştırmakta zorlanır. Örnek olarak Kaydet’e basar, ancak sistem sonucu bildirmez.</li>
 </ul>
-<table><caption>Körfezleri daraltan dört tasarım stratejisi</caption><thead><tr><th scope="col">Strateji</th><th scope="col">Örnek</th></tr></thead><tbody>
-<tr><td>Görünürlük</td><td>“Kaydet” düğmesini ve işlem durumunu kolayca görülecek yerde göster.</td></tr>
-<tr><td>İyi kavramsal model</td><td>Taslak ile yayımlanan sürüm arasındaki ilişkiyi tutarlı biçimde göster.</td></tr>
-<tr><td>İyi eşleştirme</td><td>“+” ses kontrolü sesi artırsın. Kontrol ile sonuç beklenen şekilde eşleşsin.</td></tr>
-<tr><td>Geri bildirim</td><td>Kaydet’e basılınca başarıyı veya anlaşılır bir hata mesajını göster.</td></tr>
+<table role="table"><caption>Körfezleri daraltan dört tasarım stratejisi</caption><thead role="rowgroup"><tr role="row"><th scope="col" role="columnheader">Strateji</th><th scope="col" role="columnheader">Örnek</th></tr></thead><tbody role="rowgroup">
+<tr role="row"><td role="cell">Görünürlük</td><td role="cell">“Kaydet” düğmesini ve işlem durumunu kolayca görülecek yerde göster.</td></tr>
+<tr role="row"><td role="cell">İyi kavramsal model</td><td role="cell">Taslak ile yayımlanan sürüm arasındaki ilişkiyi tutarlı biçimde göster.</td></tr>
+<tr role="row"><td role="cell">İyi eşleştirme</td><td role="cell">“+” ses kontrolü sesi artırsın. Kontrol ile sonuç beklenen şekilde eşleşsin.</td></tr>
+<tr role="row"><td role="cell">Geri bildirim</td><td role="cell">Kaydet’e basılınca başarıyı veya anlaşılır bir hata mesajını göster.</td></tr>
 </tbody></table>
 
 <h3>İki yaklaşım ve Norman’ın ders örneği</h3>
