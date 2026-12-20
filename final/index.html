@@ -1,0 +1,184 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>İBE I · Final çalışma notu</title>
+<style>
+*{box-sizing:border-box}html{scroll-padding-top:82px}body{--bg:#f4f5ef;--paper:#fff;--ink:#172d32;--sub:#506666;--line:#d6dfda;--green:#096854;--soft:#e7f4eb;margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,sans-serif;overflow-wrap:anywhere}body.dark{--bg:#101b20;--paper:#19292e;--ink:#edf5ee;--sub:#bad0cb;--line:#395052;--green:#8ae4bf;--soft:#233f3c;color-scheme:dark}
+main,nav,footer{width:min(920px,94%);margin:auto}header{background:var(--paper);position:sticky;top:0;z-index:3;border-bottom:1px solid var(--line)}nav,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}nav{padding:9px 0;flex-wrap:nowrap}nav b{margin-right:auto;white-space:nowrap}button,select,.link{background:var(--soft);color:var(--green);border:0;border-radius:12px;font:inherit;font-weight:650;font-size:15px;padding:10px 14px;min-height:44px;cursor:pointer}select{min-width:0;max-width:50%}a,strong,summary{color:var(--green)}.link{text-decoration:none;background:#dcf594;color:#112f2d}#meter{height:3px;background:#31af8b;width:0}
+.hero{background:#103d3e;color:white;padding:clamp(22px,5vw,48px);margin:20px 0;border-radius:24px;position:relative;overflow:hidden}.hero svg{width:clamp(94px,21vw,210px);position:absolute;right:2%;top:10%;opacity:.94}.hero small,h2 span{font-size:13px;letter-spacing:2px;font-weight:750;color:#dcf594}h1{font-size:clamp(27px,5.7vw,54px);line-height:1.07;letter-spacing:-.045em;margin:18px 0 26px;width:73%}.hero p{font-size:15px;color:#d9efeb;margin:0 0 18px}
+section{border:1px solid var(--line);border-radius:20px;background:var(--paper);padding:clamp(17px,4vw,38px);margin:16px 0}h2,h3{line-height:1.25;letter-spacing:-.025em}h2{font-size:clamp(23px,4vw,32px);margin:0 0 20px}h2 span{display:block;color:var(--green);margin-bottom:8px}h3{margin:26px 0 12px}p{margin:14px 0}ul,ol{padding-left:1.35em}li{margin-bottom:14px}table{width:100%;border-collapse:collapse;font-size:16px}td,th{padding:12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}th,.hint{background:var(--soft)}td:first-child{font-weight:650}details{border:1px solid var(--line);border-radius:14px;padding:0 14px;margin:10px 0}summary{padding:13px 0;cursor:pointer;font-weight:680}details p{margin-top:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.grid details{margin:0}.grid svg{display:block;width:100%;height:90px;fill:currentColor}.grid summary{text-align:center}.hint{border-radius:14px;padding:14px}.done{display:flex;align-items:center;gap:10px;border-top:1px solid var(--line);padding-top:16px;margin-top:22px;cursor:pointer;font-size:15px;font-weight:600}input{width:21px;height:21px;accent-color:#0b795f}footer{padding:10px 10px 52px;font-size:14px;color:var(--sub)}output{font-weight:bold;font-size:26px;font-variant-numeric:tabular-nums}.row{margin:16px 0}#timer{position:sticky;top:68px;background:var(--paper);padding:6px 0;border-bottom:1px solid var(--line)}#timer button{padding:8px 10px}
+@media(max-width:700px){body{font-size:16px}.grid{grid-template-columns:1fr 1fr}table,tbody,tr,td{display:block}thead{display:none}tr{padding:12px 0;border-bottom:1px solid var(--line)}td{padding:2px 0;border:none}td:first-child{color:var(--green)}#s1 td:nth-child(3){font-size:14px;color:var(--sub)}#s2 td:first-child{font-size:14px;color:var(--sub);font-weight:400}.hero svg{top:12%;width:23%}h1{font-size:clamp(22px,6.2vw,38px)}nav button{padding:8px 10px}.grid details{min-width:0;padding:0 7px;font-size:14px}h1{width:76%}}
+@media print{header,.done,#timer,.link{display:none}section,details{border:none;padding:0}details>*{display:block!important}tr,li{break-inside:avoid}.hero{background:white;color:black;padding:0}.hero svg,.hero small,.hero p{display:none}body{font-size:12pt}}
+</style><body><header><nav><b>İBE I</b><select aria-label="Konuya git" onchange="location.hash=this.value;this.selectedIndex=0"><option value="bas">Konuya git ↓</option><option value="s1">1. Soru haritası</option><option value="s2">2. Gestalt</option><option value="s3">3. Şema ve model</option><option value="s4">4. Dört bileşen</option><option value="s5">5. Norman</option><option value="s6">6. Bilişsel stiller</option><option value="s7">7. Kısa tekrar</option><option value="s8">8. Deneme</option></select><button id="theme">Gece</button></nav><div id="meter"></div></header>
+<main id="bas"><div class="hero"><small>FİNAL ÇALIŞMA NOTU</small><h1>İnsan Bilgisayar<br>Etkileşimi I</h1><svg viewBox="0 0 180 180" aria-hidden="true"><g fill="#98d9c4"><circle cx="90" cy="43" r="36"/><circle cx="41" cy="132" r="36"/><circle cx="139" cy="132" r="36"/></g><path d="M90 43L41 132H139Z" fill="#103d3e"/></svg><p>8 bölüm · 5 sınav belgesi · 60 dk deneme</p><div class="row"><a class="link" href="#s2">Gestalt çalış</a><a class="link" href="#s8">Denemeye geç</a></div><div id="progress">0 / 8 bölüm tamamlandı</div></div><section id="s1"><h2><span>01 / 08</span>Çıkmış soruların haritası</h2><table>
+<thead>
+<tr>
+<th>Konu</th>
+<th>Belgelerdeki yeri</th>
+<th>Önce oku</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gestalt</td>
+<td>2016 S4, 2021 ve 2022 S5, 2024 ve 2025 S4</td>
+<td>Ders 10, slayt 11–29</td>
+</tr>
+<tr>
+<td>Şema</td>
+<td>2021, 2022 ve 2024 S3, 2025 S2</td>
+<td>Ders 5, slayt 26–36</td>
+</tr>
+<tr>
+<td>Dört bileşen</td>
+<td>2022 ve 2025 S1</td>
+<td>Ders 1, slayt 8 ve 51</td>
+</tr>
+<tr>
+<td>Tasarım sorunları ve teoriler</td>
+<td>2021, 2022 ve 2024 S2</td>
+<td>Ders 2–3 ve 10</td>
+</tr>
+<tr>
+<td>Norman ve kavramsal model</td>
+<td>2016 ve 2024 S1</td>
+<td>Ders 3, slayt 8–16</td>
+</tr>
+<tr>
+<td>Zihinsel işlem süresi</td>
+<td>2021 ve 2022 S4</td>
+<td>Ders 4, slayt 39–56 ve Ders 5, slayt 9–25</td>
+</tr>
+<tr>
+<td>Bilişsel stiller</td>
+<td>2016 S2, 2025 S3</td>
+<td>Öğrenci notu ve 2025 sorusu</td>
+</tr>
+<tr>
+<td>Wickens</td>
+<td>2016 S3</td>
+<td>Ders 4, slayt 9–15</td>
+</tr>
+<tr>
+<td>Etkileşim ve arayüz</td>
+<td>2021 S1</td>
+<td>Ders 2, slayt 19–25</td>
+</tr>
+</tbody>
+</table><label class="done"><input type="checkbox">Bu bölümü tamamladım</label></section><section id="s2"><h2><span>02 / 08</span>Gestalt görselini nasıl çözerim?</h2><p>Gestalt yaklaşımına göre insan, parçalar arasındaki ilişkileri algılayarak anlamlı bütünler oluşturur. Görsel sorusunda ilkeyi yaz ve hangi görsel ipucunun seni o sonuca götürdüğünü tek cümleyle belirt.</p>
+<table>
+<thead>
+<tr>
+<th>Görselde ne değişiyor?</th>
+<th>İlke</th>
+<th>Nasıl açıklanır?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Öğeler arasındaki boşluk</td>
+<td><strong>Yakınlık</strong></td>
+<td>Birbirine yakın öğeler aynı grupta görünür.</td>
+</tr>
+<tr>
+<td>Renk, şekil veya boyut</td>
+<td><strong>Benzerlik</strong></td>
+<td>Aynı biçimdeki öğeleri birlikte algılarız.</td>
+</tr>
+<tr>
+<td>Bir eksenin iki yanındaki düzen</td>
+<td><strong>Simetri</strong></td>
+<td>Karşılıklı ve dengeli parçaları tek yapı gibi görürüz.</td>
+</tr>
+<tr>
+<td>Çizginin akışı</td>
+<td><strong>Süreklilik</strong></td>
+<td>Göz kesişmelerde bile düzgün devam eden yolu izler.</td>
+</tr>
+<tr>
+<td>Eksik kenarlar</td>
+<td><strong>Kapalılık / tamamlama</strong></td>
+<td>Zihin boşlukları tamamlayarak biçimi tanır.</td>
+</tr>
+<tr>
+<td>Hareket veya yön</td>
+<td><strong>Aynı yön / ortak kader</strong></td>
+<td>Aynı yönde ilerleyen öğeler bir grup oluşturur.</td>
+</tr>
+<tr>
+<td>Ön plan ile arka planın rolü</td>
+<td><strong>Desen–zemin / şekil–zemin</strong></td>
+<td>Dikkat değişince arka plandaki boşluk bir şekle dönüşebilir.</td>
+</tr>
+</tbody>
+</table><h3>Hangi ilkeyi görüyorsun?</h3><p>Önce tahmin et, sonra şekle dokun.</p><div class="grid"><details><summary><svg viewBox="0 0 160 90"><circle cx="20" cy="18" r="5"/><circle cx="20" cy="36" r="5"/><circle cx="20" cy="54" r="5"/><circle cx="20" cy="72" r="5"/><circle cx="35" cy="18" r="5"/><circle cx="35" cy="36" r="5"/><circle cx="35" cy="54" r="5"/><circle cx="35" cy="72" r="5"/><circle cx="65" cy="18" r="5"/><circle cx="65" cy="36" r="5"/><circle cx="65" cy="54" r="5"/><circle cx="65" cy="72" r="5"/><circle cx="80" cy="18" r="5"/><circle cx="80" cy="36" r="5"/><circle cx="80" cy="54" r="5"/><circle cx="80" cy="72" r="5"/><circle cx="110" cy="18" r="5"/><circle cx="110" cy="36" r="5"/><circle cx="110" cy="54" r="5"/><circle cx="110" cy="72" r="5"/><circle cx="125" cy="18" r="5"/><circle cx="125" cy="36" r="5"/><circle cx="125" cy="54" r="5"/><circle cx="125" cy="72" r="5"/></svg>Şekil 1</summary><p><b>Yakınlık</b> · Aralıklar sütunları ikişerli grupluyor.</p></details><details><summary><svg viewBox="0 0 160 90"><circle cx="30" cy="18" r="5"/><circle cx="30" cy="36" r="5"/><circle cx="30" cy="54" r="5"/><circle cx="30" cy="72" r="5"/><rect x="45" y="13" width="10" height="10"/><rect x="45" y="31" width="10" height="10"/><rect x="45" y="49" width="10" height="10"/><rect x="45" y="67" width="10" height="10"/><circle cx="70" cy="18" r="5"/><circle cx="70" cy="36" r="5"/><circle cx="70" cy="54" r="5"/><circle cx="70" cy="72" r="5"/><circle cx="90" cy="18" r="5"/><circle cx="90" cy="36" r="5"/><circle cx="90" cy="54" r="5"/><circle cx="90" cy="72" r="5"/><rect x="105" y="13" width="10" height="10"/><rect x="105" y="31" width="10" height="10"/><rect x="105" y="49" width="10" height="10"/><rect x="105" y="67" width="10" height="10"/><circle cx="130" cy="18" r="5"/><circle cx="130" cy="36" r="5"/><circle cx="130" cy="54" r="5"/><circle cx="130" cy="72" r="5"/></svg>Şekil 2</summary><p><b>Benzerlik</b> · Kareler kendi sütunlarını oluşturuyor.</p></details><details><summary><svg viewBox="0 0 160 90"><circle cx="80" cy="45" r="32" stroke="currentColor" stroke-width="8" fill="none" stroke-dasharray="36 14"/></svg>Şekil 3</summary><p><b>Kapalılık</b> · Eksik çizgileri tamamlayınca çember beliriyor.</p></details><details><summary><svg viewBox="0 0 160 90"><path d="M10 72Q80 0 150 72M10 18Q80 90 150 18" fill="none" stroke="currentColor" stroke-width="5"/></svg>Şekil 4</summary><p><b>Süreklilik</b> · Göz kesişimden sonra aynı eğriyi izliyor.</p></details></div><h3>Çıkmış görsellerin yorumları</h3><details><summary>2022 Şekil 1</summary><p><strong>Yakınlık.</strong> Noktaların biçimi sabit kalıyor. Sütunları gruplara ayıran şey aralarındaki boşluk.</p></details><details><summary>2022 Şekil 2</summary><p><strong>Benzerlik.</strong> Aralıklar aynı olsa bile kareler dairelerden ayrılıp sütun veya blok oluşturuyor. 2021 Şekil 2 de aynı mantıkla okunabilir.</p></details><details><summary>2024 Şekil 1</summary><p><strong>Kapalılık.</strong> Üçgenin kenarları çizilmediği hâlde parçaların konumundan üçgeni algılıyoruz. Keman ve vazo örneğinde eksik dış çizgileri tamamlıyorsan kapalılık, boşlukta ikinci bir biçim seçiyorsan desen–zemin öne çıkar. 2021 öğrenci cevabındaki “yakınlık” bu görüntü için zayıf bir açıklama.</p></details><details><summary>2024 Şekil 2</summary><p><strong>Süreklilik.</strong> H harfinin üzerinden geçen eğri, gözü sağdaki yaprağa taşır. Harfin eksik bölümlerini tamamlama açısından kapalılık da savunulabilir.</p></details><details><summary>2025 soldaki görsel</summary><p><strong>Desen–zemin ve kapalılık.</strong> Beyaz parçalarla koyu alan arasındaki sınır nesneyi belirginleştirir. Çizilmeyen konturu zihinde tamamlama ikinci ipucudur.</p></details><details><summary>2025 Amazon simgesi</summary><p><strong>Süreklilik.</strong> Göz eğriyi soldan sağa ok ucuna kadar izler. Okun gülümseme çağrıştırması ek bir yorumdur. Tek ok, aynı yönde hareket eden çok sayıda öğeyi göstermez.</p></details><p><strong>Kontrol:</strong> Gözüm var olan bir yolu mu izliyor, yoksa eksik bir sınırı mı tamamlıyorum? Birincisi süreklilik, ikincisi kapalılık. Logo yorumlarında resmî anahtar bulunmadığı için görsel gerekçeyi mutlaka yaz.</p><label class="done"><input type="checkbox">Bu bölümü tamamladım</label></section><section id="s3"><h2><span>03 / 08</span>Şema ve zihinsel model</h2><p><strong>Sınav cevabı.</strong> Şema, önceki deneyimlerle edinilen bilgileri düzenleyen ve yeni bilgiyi yorumlamamızı sağlayan zihinsel yapıdır. Kullanıcı tanıdık bir düzenle karşılaştığında ne yapacağını daha kolay tahmin eder. Mevcut şemalara uygun bir arayüz öğrenme süresini ve zihinsel yükü azaltabilir. Örneğin kullanıcı bir alışveriş sitesinde sepet simgesini gördüğünde seçtiği ürünleri orada bulmayı bekler.</p>
+<p><strong>Farkı örnekle hatırla.</strong> “Sepet seçilen ürünleri tutar” genel bir şemadır. “Bu sitede sepete eklediğim ürün ben ödeme yapana kadar stokta benim için ayrılır” o sistemin işleyişine dair zihinsel modeldir. Bu beklenti hatalı olabilir. Tasarımcı, stok ayırmanın hangi aşamada gerçekleştiğini açıkça göstererek yanlış beklentiyi önleyebilir.</p>
+<p>Ders 5, slayt 26–36’da şemayla eşleştirme ve zihinsel modeller ele alınıyor. Yapısal model sistemin nasıl çalıştığını, işlevsel model kullanıcının sistemi nasıl çalıştıracağını açıklar.</p><label class="done"><input type="checkbox">Bu bölümü tamamladım</label></section><section id="s4"><h2><span>04 / 08</span>Dört bileşeni bir örnekle ilişkilendir</h2><p><strong>Kullanıcı</strong> sistemi kullanan kişi, <strong>görev</strong> ulaşmak istediği sonuç, <strong>araç/arayüz</strong> kullandığı sistem ve kontroller, <strong>bağlam</strong> ise görevin gerçekleştiği fiziksel ve sosyal koşullardır.</p>
+<p><strong>2025 için örnek cevap.</strong> Bir öğrenci (kullanıcı) kalabalık bir otobüste tek eliyle (bağlam) telefonundaki kütüphane uygulamasını kullanarak (araç/arayüz) kitabının iade süresini uzatır (görev). Otobüs hareket ettiği için küçük bir düğmeye dokunmak zordur. Kitabın yanında kolay erişilen bir “Süreyi uzat” düğmesi ve işlemden sonra yeni tarihin gösterilmesi, öğrencinin görevi doğru tamamlamasını kolaylaştırır.</p>
+<p><strong>2021 için ek.</strong> Kullanıcı dokunmatik ekran, klavye veya fare gibi fiziksel araçlarla komut verir. Arayüz sonucu görsel, işitsel ya da dokunsal olarak bildirir. Klasör, masaüstü ve çöp kutusu gibi metaforlar tanıdık kavramları dijital ortama taşır.</p><label class="done"><input type="checkbox">Bu bölümü tamamladım</label></section><section id="s5"><h2><span>05 / 08</span>Norman’ın yedi aşaması ve iki körfezi</h2><table>
+<thead>
+<tr>
+<th>Aşama</th>
+<th>Kütüphane örneği</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Hedef ve beklenti</td>
+<td>Kitabı bir hafta daha elimde tutmak istiyorum.</td>
+</tr>
+<tr>
+<td>2. Niyet</td>
+<td>Ödünç süresini uygulamadan uzatmaya karar veriyorum.</td>
+</tr>
+<tr>
+<td>3. Eylem dizisini belirleme</td>
+<td>Kitaplarım ekranını açmayı, kitabı seçmeyi ve uzatmayı planlıyorum.</td>
+</tr>
+<tr>
+<td>4. Gerçekleştirme</td>
+<td>Planladığım adımları uygulayıp düğmeye basıyorum.</td>
+</tr>
+<tr>
+<td>5. Algılama</td>
+<td>Ekranda yeni iade tarihini görüyorum.</td>
+</tr>
+<tr>
+<td>6. Yorumlama</td>
+<td>Sistemin ödünç süresini değiştirdiğini anlıyorum.</td>
+</tr>
+<tr>
+<td>7. Değerlendirme</td>
+<td>Yeni tarihin ihtiyacım olan haftayı kapsayıp kapsamadığını kontrol ediyorum.</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>Gerçekleştirme körfezi</strong> hedef ile arayüzde yapılabilen eylemler arasındaki açıklıktır. Kullanıcı uzatma seçeneğini bulamıyorsa bu körfez büyüktür.</li>
+<li><strong>Değerlendirme körfezi</strong> sistemin durumuyla kullanıcının bu durumu anlayıp hedefiyle karşılaştırabilmesi arasındaki açıklıktır. Düğmeye basınca yalnızca “Kod 01” görünüyorsa kullanıcı işlemin başarılı olup olmadığını anlayamaz.</li>
+</ul>
+<h3>2024 S1 — İyi bir kavramsal modeli nasıl kullanırsınız?</h3>
+<p>Önce öğrencinin ödünç alma sürecindeki kavramlarını belirlerim. Her kitabı kendi iade tarihi ve uzatma seçeneğiyle aynı yerde gösteririm. Öğrenci hangi kitabı uzatacağını ve işlemin sonucunu önceden tahmin edebilir. İşlemden sonra eski ve yeni tarihi birlikte gösteririm. Böylece kullanıcı hem ne yapacağını hem de hedefine ulaşıp ulaşmadığını anlayabilir.</p>
+<p><strong>Dört tasarım ilkesi</strong> · Görülebilirlik seçeneği buldurur. Kavramsal model sistemin işleyişini anlaşılır kılar. Anlamlı eşleştirme düğmeyi ilgili kitapla ilişkilendirir. Geri bildirim sonucu gösterir.</p>
+<h3>2021, 2022 ve 2024 S2 — Tasarım sorunlarında hangi teoriler kullanılır?</h3>
+<p>2021 öğrenci cevabının önerdiği ikili <strong>Norman’ın eylem döngüsü ve körfez yaklaşımı</strong> ile <strong>Gestalt’ın algısal örgütleme kuramıdır</strong>. Norman, kullanıcının amacını eyleme dönüştürürken ve sonucu değerlendirirken yaşadığı zorlukları açıklar. Gestalt, kullanıcının ekrandaki öğeleri nasıl grupladığını açıklar.</p>
+<p>Soru geniş yorumlanabilir. ODTÜ Ders 2, slayt 11–18’de Shneiderman’ın tasarım kuralları ve Suchman’ın eylemleri içinde bulunulan duruma göre ele alan yaklaşımı da var. Hocanın bu soruda beklediği kesin listeyi gösteren resmî anahtar yok.</p><label class="done"><input type="checkbox">Bu bölümü tamamladım</label></section><section id="s6"><h2><span>06 / 08</span>Bilişsel stiller ve psikoloji</h2><p><strong>2025 S3 — Alan bağımlı ve alan bağımsız.</strong> Alan bağımlı eğilim gösteren kişi, bir öğeyi algılarken çevresindeki genel düzenden ve dış ipuçlarından daha çok etkilenir. Alan bağımsız eğilim gösteren kişi, hedef öğeyi karmaşık bir arka plandan daha kolay ayırabilir. Örneğin çok sayıda bağlantı içeren bir ders sitesinde ilk kullanıcı vurgulanmış başlık ve gezinme yolundan daha fazla yararlanırken ikinci kullanıcı aradığı bağlantıyı çevresindeki içerikten daha kolay ayırabilir.</p>
+<p>2016 notundaki diğer çiftler bütünsel/seri (genel yapı veya adım adım ilerleme), pasif/aktif (yönlendirme veya inisiyatif alma) ve görsel/işitsel (sunum tercihi). Bunlar eğilimlerdir. Alan bağımlılığını doğrudan pasiflikle eşitleme.</p>
+<p><strong>2022 S4 — Zihinsel işlem süresi nasıl azaltılır?</strong> Dikkat ve çalışma belleği sınırlıdır. İlgili bilgileri birlikte göstererek arama süresini azaltırım. Seçenekleri görünür tutarak hatırlama yükünü hafifletirim. Tutarlı konumlar ve tanıdık simgelerle öğrenilmiş davranışlardan yararlanırım. Örneğin öğrencinin iade tarihini aklında tutup başka sayfaya geçmesi yerine tarih ve uzatma düğmesini yan yana gösteririm. Sonuç mesajı da tekrar kontrol ihtiyacını azaltır.</p>
+<p><strong>2016 S3 — Wickens modeli.</strong> Algısal ön işlemci duyusal girdiyi ilk aşamada işler. Algı sistemi girdiye anlam verir. Kısa süreli bellek güncel bilgiyi tutar, uzun süreli bellek deneyim sağlar. Karar ve tepki seçimi aşamasında uygun eylem belirlenir, ardından tepki gerçekleştirilir. Dikkat kaynakları bu süreçler arasında paylaşılır. Ders 4, slayt 15’teki tam şemada dikkat ayrı bir kaynaktır.</p><label class="done"><input type="checkbox">Bu bölümü tamamladım</label></section><section id="s7"><h2><span>07 / 08</span>Kalan sunumlardan kısa tekrar</h2><ul>
+<li><strong>Ders 6 · Kullanılabilirlik.</strong> Etkililik görevin doğru ve tam yapılması, verimlilik bunun için harcanan kaynaklarla sonuç arasındaki ilişki, memnuniyet ise kullanıcının deneyimiyle ilgilidir. Uzatma başarısı, harcanan süre ve işlem sonrası değerlendirme ayrı ayrı ölçülebilir.</li>
+<li><strong>Ders 9 · Bilişsel modelleme.</strong> KLM ile bir görev küçük işlemlere ayrılarak süre tahmin edilir. K tuşa basma, P işaretleme, H eli cihazlar arasında taşıma, D çizim, M zihinsel hazırlık, R sistem yanıt süresidir. Kullanıcının karar vermesi M, uygulamanın yanıtını beklemesi R’dir.</li>
+<li><strong>Ders 11 · Erişilebilirlik.</strong> Farklı yeteneklere sahip kullanıcıların görevi yapabilmesini amaçlar. Örneğin uzatma sonucunu yalnızca renkle bildirmek bazı kullanıcıların sonucu kaçırmasına yol açar. Açık metin, klavye erişimi ve ekran okuyucunun duyurabileceği durum mesajı kullanılır.</li>
+</ul>
+<p><strong>Kapsam sınırı.</strong> Dokuz sunumda dağıtık biliş için ayrı bir konu anlatımı ve 2016’daki dört bilişsel stil çiftinin eksiksiz bir listesini doğrulayamadım. Şema sorusundaki açıklama, Ders 5 ile 2021 notunun birlikte yorumudur.</p><label class="done"><input type="checkbox">Bu bölümü tamamladım</label></section><section id="s8"><h2><span>08 / 08</span>Kendini dene | 60 dakika</h2><div class="row" id="timer"><output id="clock">60:00</output><button id="start">Başlat</button><button id="reset">Sıfırla</button></div><p><strong>1.</strong> <strong>10 dk</strong> Gürültülü bir istasyonda bilet alan yolcu üzerinden dört bileşeni ilişkilendir. Bağlam tasarımı nasıl değiştirir?</p><details><summary>Örnek cevabı göster</summary><p>Yolcu, bilet alma, bilet makinesi ve gürültülü istasyon. Sesli uyarıyı ekranda yazıyla da göster.</p></details><p><strong>2.</strong> <strong>10 dk</strong> Bir çevrim içi mağazada şema ile zihinsel model arasındaki farkı birer cümleyle açıkla.</p><details><summary>Örnek cevabı göster</summary><p>Sepetin ürünleri toplaması genel şemadır. Sepete eklemenin stok ayırdığı beklentisi sisteme özgü bir zihinsel modeldir.</p></details><p><strong>3.</strong> <strong>15 dk</strong> Bilet iptal düğmesi bulunamıyor. Düğme bulunduktan sonra da işlemin sonucu anlaşılmıyor. İki sorunu adlandır ve Norman’ın ilkeleriyle çöz.</p><details><summary>Örnek cevabı göster</summary><p>Düğmeyi bulamamak gerçekleştirme, sonucu anlayamamak değerlendirme körfezidir. İptali ilgili biletin yanında göster ve sonucu açıkça bildir.</p></details><p><strong>4.</strong> <strong>10 dk</strong> Alan bağımlı ve bağımsız eğilimleri aynı harita uygulaması üzerinden karşılaştır.</p><details><summary>Örnek cevabı göster</summary><p>Alan bağımlı kullanıcı vurgulanmış güzergâhtan yararlanır. Alan bağımsız kullanıcı hedef durağı kalabalık bir haritada daha kolay ayırt edebilir.</p></details><p><strong>5.</strong> <strong>15 dk</strong> 2022, 2024 ve 2025 görsellerinin cevaplarını kapat. Her görsel için bir ilke ve onu destekleyen bir görsel ipucu yaz.</p><details><summary>Örnek cevabı göster</summary><p>2022’de aralık ve biçime, 2024’te eksik kenarlara ve eğriye, 2025’te zemin ve ok yönüne bak. Ayrıntılar Gestalt bölümünde.</p></details><p><strong>Son kontrol</strong> · Tanımı yazdım mı? Örnekte kavramın hangi ayrıntıya karşılık geldiğini gösterdim mi? Tasarım kararının kullanıcıya nasıl yardım ettiğini açıkladım mı?</p><label class="done"><input type="checkbox">Bu bölümü tamamladım</label></section></main><footer><a href="#bas">↑ Başa dön</a><p>Dayanaklar, paylaşılan 2022, 2024 ve 2025 sınav kâğıtları, 2021 ile 2016 etiketli öğrenci belgeleri ve Kürşat Çağıltay’ın <a href="https://ocw.metu.edu.tr/course/view.php?id=257">ODTÜ açık ders sunumları</a>. Ders ve slayt numaraları ODTÜ sırasını izler. Cevaplar çalışma önerisidir. Öğrenci belgelerinin resmî cevap anahtarı olduğu doğrulanmadı.</p></footer>
+<script>
+const $=id=>document.getElementById(id),boxes=[...document.querySelectorAll('input')];
+function save(k,v){try{localStorage.setItem('ibe1-'+k,v)}catch{}}
+function get(k){try{return localStorage.getItem('ibe1-'+k)}catch{return null}}
+function theme(d){document.body.classList.toggle('dark',d);$('theme').textContent=d?'Gündüz':'Gece'}
+theme(get('theme')?get('theme')==='dark':matchMedia('(prefers-color-scheme: dark)').matches);
+$('theme').onclick=()=>{theme(!document.body.classList.contains('dark'));save('theme',document.body.className||'light')};
+function progress(){let n=boxes.filter(b=>b.checked).length;$('meter').style.width=n*12.5+'%';$('progress').textContent=n+' / 8 bölüm tamamlandı'}
+boxes.forEach((b,i)=>{b.checked=get(i)==='1';b.onchange=()=>{save(i,+b.checked);progress()}});progress();
+let left=3600,end=0;
+function draw(){let pad=n=>String(n).padStart(2,'0');$('clock').textContent=pad(Math.floor(left/60))+':'+pad(left%60);$('start').textContent=end?'Duraklat':left===3600?'Başlat':left?'Sürdür':'Bitti';$('start').disabled=!left}
+function tick(){if(end){left=Math.max(0,Math.ceil((end-Date.now())/1000));if(!left)end=0;draw()}}
+$('start').onclick=()=>{tick();end=end?0:Date.now()+left*1000;draw()};$('reset').onclick=()=>{end=0;left=3600;draw()};setInterval(tick,500);
+</script></body></html>
